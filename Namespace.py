@@ -9,3 +9,4 @@ def outer():
 outer()
 print(x)
 print(len("Python"))
+
